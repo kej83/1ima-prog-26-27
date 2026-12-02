@@ -21,37 +21,6 @@ Lag filen `dobling.html`. Skriv `!` og trykk Tab, og skriv dette inni `<body>`:
 
 Lagre og kjør. Tallet dobler seg helt til det passerer tusen.
 
-### De fire delene
-
-En `while`-løkke har alltid disse fire delene, og alle fire må være på plass:
-
-| Del | I koden | Hva den gjør |
-| --- | --- | --- |
-| Startverdi | `let tall = 1;` | Verdien løkka begynner med. Står **før** løkka. |
-| Vilkåret | `while (tall < 1000)` | Et logisk uttrykk fra hefte 2. Så lenge det er `true`, gjentas blokka. |
-| Blokka | `{ ... }` | Linjene som skal gjentas |
-| Endringen | `tall = tall * 2;` | Flytter `tall` nærmere at vilkåret blir `false` |
-
-Les vilkåret høyt som en setning: **«så lenge tall er mindre enn 1000, gjenta blokka».** Det er nøyaktig det `while` betyr.
-
-### Følg løkka med blyant
-
-Fyll ut tabellen for hånd, **uten PC**. De to første radene er gjort for deg.
-
-| Runde | `tall` før runden | Er `tall < 1000`? | Skrives ut | `tall` etter runden |
-| --- | --- | --- | --- | --- |
-| 1 | 1 | `true` | 1 | 2 |
-| 2 | 2 | `true` | 2 | 4 |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
-
-Hvor mange runder kjører løkka til sammen før den stopper, og hvilken verdi har `tall` når «Over tusen!» skrives ut?
-
-Svar: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-Legg merke til at vilkåret sjekkes **før** hver runde. Når det er `false`, hopper programmet rett forbi hele blokka og fortsetter på linja under.
-
 ### Kortformer
 
 Endringen kan skrives kortere. Du kjenner `++` fra hefte 1.
