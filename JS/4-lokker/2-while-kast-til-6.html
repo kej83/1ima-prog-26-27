@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Kast til du får 6-er.</h1>
+
+    <script>
+        let kast = Math.ceil(Math.random()*6);
+        document.write(`Du fikk en ${kast}-er.<br>`);
+        let antallKast = 1
+        // Kast på nytt så lenge du ikke har fått 6.
+        // ! betyr ikke
+        // Her fungerer også kast != 6
+        while (!(kast === 6) && antallKast < 7) {
+            kast = Math.ceil(Math.random()*6);
+            document.write(`Du fikk en ${kast}-er.<br>`);
+            // TODO: oppdater antallKast
+            antallKast++;
+        }
+        if (antallKast == 7 && kast != 6) {
+            document.write(`Du brukte ${antallKast} kast. INGEN seksere! Game over!`);
+        }
+        else {
+            // TODO: skrive ut antallKast
+        document.write(`Du brukte ${antallKast} kast`);
+        }
+        
+        // Oppgaver:
+        // a) Tell hvor mange kast du trengte for å få sekser.
+        // b) Hvis du ikke fikk sekser etter 7 kast, stopp løkka og skriv ut "Du tapte!"
+    </script>
+</body>
+</html>
